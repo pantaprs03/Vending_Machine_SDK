@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tcvendspringsdkdemo</string>
+    <string name="ui_base_back">return</string>
+    <string name="ui_base_exit">Exit the system</string>
+    <string name="background_menu_settings">Menu Settings</string>
+    <string name="background_menu_set_tool">Setup Tools</string>
+    <string name="background_menu_func_set">Functional settings</string>
+    <string name="background_menu_drop_sensor_whole">Detection of whole machine</string>
+    <string name="background_menu_enable_bill_escrow">Banknotes can be returned</string>
+    <string name="background_menu_enable_change">Coins can be found for change</string>
+    <string name="background_menu_give_change_direct">Find change directly</string>
+    <string name="background_menu_glass_demist_enable">Glass defogging</string>
+
+    <string name="background_serial_port_setup">Serial port settings</string>
+    <string name="serial_port_motherboard_serial">Motherboard serial port</string>
+    <string name="serial_port_motherboard_baud_rate">Motherboard baud rate</string>
+    <string name="serial_port_server_serial">Serial port of the secondary cabinet</string>
+
+
+    <string name="background_drive_spring_set">Spring machine settings</string>
+    <string name="background_drive_lift_set">Lift Settings</string>
+    <string name="background_drive_lattice_set">Grid Settings</string>
+    <string name="background_drive_coff_set">Coffee machine settings</string>
+    <string name="background_drive_snake_set">Snake machine settings</string>
+    <string name="background_drive_light_set">Light bar settings</string>
+    <string name="background_drive_setting">Settings</string>
+    <string name="background_drive_tips_input_slotno">Please enter the cargo route number!</string>
+    <string name="background_drive_tips_select_cabinetno">Please select the cabinet number</string>
+    <string name="background_drive_modify_ask">Confirm to modify?</string>
+    <string name="background_drive_set">set up</string>
+    <string name="background_drive_query">Query</string>
+    <string name="background_drive_clean">Clear</string>
+    <string name="background_drive_clean_fault">Clear the driver board failure</string>
+    <string name="background_drive_query_slot">Inquiry of cargo routes</string>
+    <string name="background_drive_query_fault">Inquiry of driver board failure</string>
+    <string name="background_spring_self_check">Self-test</string>
+    <string name="background_spring_reset">Reset</string>
+    <string name="background_spring_set_heat_cool">Turn refrigeration on or off (heating)</string>
+    <string name="background_spring_set_temp">Target temperature for refrigeration (heating)</string>
+    <string name="background_spring_glass_heat_open">Glass heating on</string>
+    <string name="background_spring_glass_heat_close">Glass heating off</string>
+    <string name="background_spring_led_open">Turn on the LED light bar</string>
+    <string name="background_spring_led_close">Turn off the LED light bar</string>
+    <string name="background_spring_buzzer_open">Turn on the buzzer</string>
+    <string name="background_spring_buzzer_close">Turn off the buzzer</string>
+    <string name="background_spring_double_ask">Confirm to merge with the next cargo lane into one cargo lane?</string>
+    <string name="background_spring_set_slot_spring">Set as a spring cargo lane (replace it with caution!)</string>
+    <string name="background_spring_set_slot_belts">Set as a belt cargo route (carefully change!)</string>
+    <string name="background_spring_set_slot_spring_all">All set as spring cargo lanes (replace carefully!)</string>
+    <string name="background_spring_set_slot_belts_all">All are set as belt cargo routes (revise carefully!)</string>
+    <string name="background_spring_set_single_slot">Split into single-cargo route (carefully modify it!)</string>
+    <string name="background_spring_set_single">Split</string>
+    <string name="background_spring_set_double_slot">Merge with the next cargo route into a double cargo route (carefully change!)</string>
+    <string name="background_spring_set_double">merge</string>
+    <string name="background_spring_set_single_slot_all">All set as single-cargo routes (carefully change!)</string>
+    <string name="background_spring_test_mode">Test mode (power off to stop)</string>
+
+    <string name="background_backgroound_ensure">Sure</string>
+    <string name="background_backgroound_cancel">Cancel</string>
+
+    <string name="background_lift_tips_select_control_action">Please select Control Action!</string>
+    <string name="background_lift_tips_select_query_parameters">Please select the query parameters!</string>
+    <string name="background_lift_tips_select_set_parameters">Please select the parameters to set!</string>
+    <string name="background_lift_tips_set_value_canont_empty">The value set cannot be empty!</string>
+
+    <string name="background_notify_contact_merchant">Please contact the merchant</string>
+    <string name="background_drive_tips_clean_fault_success">Clearing the fault successfully</string>
+    <string name="background_drive_tips_no_fault">No trouble</string>
+    <string name="background_drive_tips_have_fault">There is a fault</string>
+    <string name="ui_base_notify_coin_back">Refunding coins</string>
+    <string name="ui_base_notify_coinback_success">Coin refund successfully</string>
+    <string name="ui_base_notify_coinback_fail">Failed to refund</string>
+
+    <string name="ui_base_notify_slot">Cargo route:</string>
+    <string name="ui_base_notify_not_open">Not yet enabled</string>
+    <string name="ui_base_notify_loading">Loading</string>
+    <string name="ui_base_notify_load_fail">Loading failed</string>
+    <string name="ui_base_notify_invalid_slot">Invalid cargo route</string>
+    <string name="ui_base_notify_sys_busy">The system is busy</string>
+    <string name="ui_base_notify_slot_faultSlot">Faulty cargo lane</string>
+    <string name="ui_base_notify_slot_fault">Faulty cargo route:</string>
+    <string name="ui_base_notify_slot_code">Fault code:</string>
+    <string name="ui_base_notify_slot_err">Fault:</string>
+    <string name="ui_base_notify_sold_out">This product is sold out, please select other products!</string>
+    <string name="ui_base_notify_select_other">Please select other products!</string>
+    <string name="ui_base_aisle_name">Cargo route number</string>
+    <string name="ui_base_notify_shipping">Shipping is in progress</string>
+    <string name="ui_base_notify_shipment_fail">Shipping failed</string>
+    <string name="ui_base_notify_contact_merchant">Please contact the merchant</string>
+    <string name="ui_base_notify_fail_contact">Shipping failed, please contact the merchant!</string>
+    <string name="ui_base_notify_shipment_success">Successful shipment</string>
+    <string name="ui_base_notify_receive_goods">Please receive your product</string>
+    <string name="ui_base_notify_shipsuc_rec_notify">Shipping is successful, please receive your product!</string>
+    <string name="ui_base_notify_receive_goods_first">Please take the product</string>
+
+    <string name="background_func_coin_open_set">Set the type of receiving coin (fill in 16 digits, 1 means receiving, 0 means prohibited)</string>
+    <string name="background_func_paper_open_set">Set the type of receiving banknotes (fill in 16 digits, 1 means receiving, 0 means prohibited)</string>
+    <string name="background_func_paper_coin_open_tips">Only 1 or 0 can be filled in, please fill in 16</string>
+    <string name="background_func_coin_prestorage">Coins pre-deposit</string>
+    <string name="background_menu_preparemoney_please">Please preinstall coins</string>
+    <string name="background_menu_preparemoney_end">Pre-installation ends</string>
+    <string name="background_bill_type_enable_all">Receive all banknotes</string>
+    <string name="background_bill_type_disable_all">All banknotes are prohibited</string>
+    <string name="background_coin_type_enable_all">Receive all coins</string>
+    <string name="background_coin_type_disable_all">All coins are prohibited</string>
+    <string name="background_menu_preparemoney_clean">Preinstalled and cleared</string>
+    <string name="ui_base_menu_save">keep</string>
+    <string name="ui_base_begin">start</string>
+    <string name="ui_base_backgroound_ensure">confirm</string>
+    <string name="ui_base_backgroound_cancel">Cancel</string>
+    <string name="ui_base_end">Finish</string>
+    <string name="ui_base_saving">keep</string>
+
+
+    <string name="background_backgroound_clear_fault">Clear the fault</string>
+    <string name="background_backgroound_query_fault">Query faults</string>
+
+    <string name="background_lat_query_addr">Query the grid address</string>
+    <string name="background_lat_query_slot">Query grid</string>
+    <string name="background_lat_input_start_cabinetno">Please enter the starting grid number</string>
+    <string name="background_lat_input_start_row">Please enter the starting line</string>
+    <string name="background_lat_input_row">Please enter the line number</string>
+    <string name="background_lat_input_start_column">Please enter the starting column</string>
+    <string name="background_lat_input_end_column">Please enter the end column</string>
+    <string name="background_lat_input_cabinetno">Please enter the grid number</string>
+    <string name="background_lat_set_success">Setting successfully</string>
+    <string name="background_lat_start_cabinetno">Starting grid</string>
+    <string name="background_lat_end_cabinetno">End grid</string>
+    <string name="background_lat_open_cabinetno">Open the grid</string>
+    <string name="background_lat_close_cabinetno">Close the grid</string>
+    <string name="background_lat_start_row">Start line (0-11)</string>
+    <string name="background_lat_end_row">End line (0-11)</string>
+    <string name="background_lat_set_scan_light">Scanning light settings</string>
+    <string name="background_lat_row">Route (1-10)</string>
+    <string name="background_lat_start_column">Starting column (1-8)</string>
+    <string name="background_lat_end_column">Ending column (1-8)</string>
+    <string name="background_lat_invaild">invalid</string>
+    <string name="background_lat_set_vaild">Effective grid settings</string>
+
+    <string name="background_tip_wait_amoment">Please wait</string>
+    <string name="background_tip_select_sure">Please select OK</string>
+
+    <string name="background_tip_set_select_cabinet_no">Please select the cabinet number for the following settings</string>
+
+    <string name="board_tip_off_closing">Closed</string>
+    <string name="board_tip_off_success">Close successfully</string>
+    <string name="board_tip_off_fail">Close failed</string>
+    <string name="background_drive_check_seriport">Please check serial communication</string>
+    <string name="background_drive_slot_testing">Cargo lane testing</string>
+
+    <string name="background_notify_shipment_success">Successful shipment</string>
+    <string name="background_notify_receive_goods">Please receive your product</string>
+    <string name="background_notify_shipment_fail">Shipping failed</string>
+
+
+    <string name="inch_query_param_string1">CHTP~0~query all temperature control parameters</string>
+    <string name="inch_query_param_string2">CHTP~1~temperature control mode</string>
+    <string name="inch_query_param_string3">CHTP~2~Target temperature</string>
+    <string name="inch_query_param_string4">CHTP~3~Defrost time</string>
+    <string name="inch_query_param_string5">CHTP~4~ continuous working time</string>
+    <string name="inch_query_param_string6">CHLEDP~0~query all light strip parameters</string>
+    <string name="inch_query_param_string7">CHLEDP~1~ light strip switch</string>
+    <string name="inch_query_param_string8">CHLEDP~2~ Power output percentage</string>
+    <string name="inch_query_param_string9">CHGLP~0~query all glass defogging parameters</string>
+    <string name="inch_query_param_string10">CHGLP~1~glass defogging switch</string>
+    <string name="inch_query_param_string11">CHGLP~2~ Power output percentage</string>
+    <string name="inch_query_param_string12">CHMDBP~0~query all MDB device parameters</string>
+    <string name="inch_query_param_string13">CHMDBP~1~Coin Device Parameters</string>
+    <string name="inch_query_param_string14">CHMDBP~2~Billiard parameters</string>
+    <string name="inch_query_param_string15">CHMDBP~3~non-cash equipment parameters</string>
+    <string name="inch_query_param_string16">CHMDBP~4~General parameters</string>
+    <string name="inch_query_param_string17">CHSLP~0~query all cargo route related parameters</string>
+    <string name="inch_query_param_string18">CHSLP~1~cargo lane arrangement method</string>
+    <string name="inch_query_param_string19">CHSLP~2~ Motor shake times</string>
+    <string name="inch_query_param_string20">CHSLP~3~cargo lane drive mode</string>
+    <string name="inch_query_param_string21">CHSLP~4~cargo lane combination status</string>
+
+
+    <string name="inch_set_param_string52">6~Control buzzer 0 1 on</string>
+
+
+    <string name="inch_action_string1">0~Photo inspection self-test</string>
+    <string name="inch_action_string2">1~Freight test</string>
+    <string name="inch_action_string3">2~Pre-loaded banknotes and coins</string>
+    <string name="inch_action_string4">3~Clear banknotes for change</string>
+    <string name="inch_action_string5">5~Request to verify age</string>
+    <string name="inch_action_string6">255~Stop (exit) the currently executed action</string>
+    <string name="inch_action_string7">TestSelectGoods~Test the selection path interface</string>
+    <string name="inch_action_string8">TestShoppingCar~Test shopping cart selection interface</string>
+    <string name="inch_action_string9">TestPickUpGoodsCode~Test the pickup code interface</string>
+    <string name="inch_action_string10">TestWaitPay~test waiting payment interface</string>
+    <string name="inch_action_string11">Title~ Status Bar Content</string>
+    <string name="inch_action_string12">Tips~prompt window content</string>
+    <string name="inch_action_string13">Update~Update the driver board program</string>
+
+    <string name="inch_query_string1">0~General query, VMC reports the parameters that need to be reported at present, and the last one will not be sent after the next SN changes.</string>
+    <string name="inch_query_string2">1~Check the amount of income</string>
+    <string name="inch_query_string3">2~Query button</string>
+    <string name="inch_query_string4">3~Check the door switch status</string>
+    <string name="inch_query_string5">4~Check the temperature control status</string>
+    <string name="inch_query_string6">5~Check the status of the light strip</string>
+    <string name="inch_query_string7">6~Check the defogging status of glass doors</string>
+    <string name="inch_query_string8">7~Check the optical inspection status</string>
+    <string name="inch_query_string9">8~Check the status of the cargo route</string>
+    <string name="inch_query_string10">9~Check the MDB peripheral status</string>
+    <string name="inch_query_string11">200~The motherboard is mandatory to answer all statuses at once</string>
+
+    <string name="background_menu_close">closure</string>
+    <string name="background_lift_do_start">implement</string>
+    <string name="background_lift_query_params">Query parameters</string>
+    <string name="background_lifT_action">Execute action commands</string>
+    <string name="background_lift_set_params">Set parameters (revise carefully!)</string>
+    <string name="background_lift_tips_select_floor_no">Please select the layer number!</string>
+    <string name="background_lift_tips_select_group_no">Please select the group number!</string>
+    <string name="background_please_choose">Please select...</string>
+    <string name="background_coffee_data_error">Data Error</string>
+
+
+    <string name="app_slowclick">Please click slowly</string>
+
+    <string name="background_syj_hide_key">Hide the keyboard</string>
+    <string name="background_syj_enable_tips">Please enter the pump number to enable (separate and end with, number)</string>
+    <string name="background_syj_disabled_tips">Please enter the water pump number to be disabled (separated by, and ended with,)</string>
+    <string name="outflow_calibration_process">Extraction calibration process</string>
+    <string name="test_demo_01">Shipping examples</string>
+    <string name="test_demo_02">shipments</string>
+    <string name="test_demo_03">test cargo lane</string>
+    <string name="test_demo_04">test</string>
+    <string name="test_demo_05">Query driver board program version</string>
+</resources>

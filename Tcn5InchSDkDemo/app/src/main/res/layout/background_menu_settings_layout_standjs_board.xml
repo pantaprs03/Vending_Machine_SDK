@@ -1,0 +1,754 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_main_background"
+    android:orientation="vertical">
+
+
+    <com.tcn.sdk.springdemo.Titlebar
+        android:id="@+id/menu_setttings_titlebar"
+        android:layout_width="match_parent"
+        android:layout_height="100px"
+        >
+
+    </com.tcn.sdk.springdemo.Titlebar>
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:id="@+id/layout2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+<!--            <Button-->
+<!--                android:id="@+id/main_serport"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:gravity="center"-->
+<!--                android:text="设置串口"-->
+<!--                android:textColor="@color/ui_base_red"-->
+<!--                android:textSize="18sp"-->
+<!--                android:background="@color/ui_base_blue"-->
+<!--                android:layout_height="60px" />-->
+
+
+            <com.tcn.sdk.springdemo.ButtonEditSelectD
+                android:id="@+id/menu_spr_ship_slot"
+                android:layout_width="match_parent"
+                android:layout_height="100px"
+                style="@style/background_lrmarginss">
+
+            </com.tcn.sdk.springdemo.ButtonEditSelectD>
+
+
+            <com.tcn.sdk.springdemo.ButtonEditSelectD
+                android:id="@+id/menu_spr_ship_slot_test"
+                android:layout_width="match_parent"
+                android:layout_height="100px"
+                style="@style/background_lrmarginss">
+
+            </com.tcn.sdk.springdemo.ButtonEditSelectD>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.tcn.sdk.springdemo.ButtonEditSelectD
+                    android:id="@+id/menu_ys_query_drive_fault"
+                    android:layout_width="0px"
+                    android:layout_height="100px"
+                    android:layout_weight="1"
+                    style="@style/background_lrmarginss">
+
+                </com.tcn.sdk.springdemo.ButtonEditSelectD>
+
+                <com.tcn.sdk.springdemo.ButtonEditSelectD
+                    android:id="@+id/menu_ys_clear_drive_fault"
+                    android:layout_width="0px"
+                    android:layout_height="100px"
+                    android:layout_weight="1"
+                    style="@style/background_lrmarginss">
+
+                </com.tcn.sdk.springdemo.ButtonEditSelectD>
+            </LinearLayout>
+
+            <com.tcn.sdk.springdemo.ButtonSwitch
+                android:id="@+id/menu_ys_light_check"
+                android:layout_width="match_parent"
+                android:layout_height="100px"
+                style="@style/background_lrmarginson"
+                android:visibility="visible">
+
+            </com.tcn.sdk.springdemo.ButtonSwitch>
+
+            <com.tcn.sdk.springdemo.ButtonEditSelectD
+                android:id="@+id/menu_ys_query_drive_info"
+                android:layout_width="match_parent"
+                android:layout_height="100px"
+                style="@style/background_lrmarginss">
+
+            </com.tcn.sdk.springdemo.ButtonEditSelectD>
+
+
+            <com.tcn.sdk.springdemo.ButtonEditSelectD
+                android:id="@+id/menu_ys_action"
+                android:layout_width="match_parent"
+                android:layout_height="100px"
+                style="@style/background_lrmarginss">
+
+            </com.tcn.sdk.springdemo.ButtonEditSelectD>
+
+            <com.tcn.sdk.springdemo.ButtonEditSelectD
+                android:id="@+id/menu_ys_query_param"
+                android:layout_width="match_parent"
+                android:layout_height="100px"
+                style="@style/background_lrmarginss">
+
+            </com.tcn.sdk.springdemo.ButtonEditSelectD>
+
+            <com.tcn.sdk.springdemo.ButtonEditSelectD
+                android:id="@+id/menu_ys_set_param_select"
+                android:layout_width="match_parent"
+                android:layout_height="100px"
+                android:layout_marginBottom="10dp"
+                style="@style/background_lrmarginss"
+                android:layout_marginRight="10px">
+
+            </com.tcn.sdk.springdemo.ButtonEditSelectD>
+
+            <TextView
+                android:id="@+id/tv_read_cmd"
+                android:background="@color/ui_base_ghostwhite"
+                android:layout_width="match_parent"
+                android:layout_height="60px"/>
+            <TextView
+                android:id="@+id/tv_read_string"
+                android:background="@color/ui_base_ghostwhite"
+                android:layout_width="match_parent"
+                android:layout_height="100px"/>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                >
+
+                <LinearLayout
+                    android:visibility="gone"
+                    android:id="@+id/ll_wendu"
+                    android:layout_width="match_parent"
+                    android:layout_height="64px"
+                    android:layout_marginTop="179px"
+                    android:layout_marginLeft="200px"
+                    android:layout_marginRight="200px"
+                    android:orientation="horizontal"
+                    app:layout_constraintEnd_toStartOf="@+id/wd_model_btn"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:id="@+id/wd_model_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="64px"
+                        android:layout_weight="1"
+                        android:background="@drawable/bchestnut_edittext_background"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/wd_model_board"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center_vertical"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:inputType="text"
+                            android:paddingLeft="5dp"
+                            android:text=""
+                            android:textSize="24px" />
+
+                        <View
+                            android:layout_width="20px"
+                            android:layout_height="20px"
+                            android:layout_marginTop="6px"
+                            android:layout_marginRight="25px"
+                            android:background="@drawable/bcoffee_triangle_bg" />
+                    </LinearLayout>
+
+                    <EditText
+                        android:id="@+id/set_temp_edit"
+                        android:layout_width="match_parent"
+                        android:layout_height="64px"
+                        android:layout_weight="1"
+                        android:background="@drawable/bchestnut_edittext_background"
+                        android:hint="Please enter temperature"
+                        android:inputType="numberSigned"
+                        android:maxLength="3"
+                        android:paddingLeft="10px"
+                        android:textSize="24px" />
+                </LinearLayout>
+
+                <Button
+                    android:visibility="gone"
+                    android:id="@+id/wd_model_btn"
+                    android:layout_width="144px"
+                    android:layout_height="60px"
+                    android:layout_marginTop="181px"
+                    android:layout_marginRight="37px"
+                    android:gravity="center"
+                    android:text="@string/background_backgroound_ensure"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ui_base_ghostwhite"
+                    android:textSize="24px"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="1150px"
+                    android:layout_marginTop="22px"
+                    app:layout_constraintTop_toBottomOf="@+id/ll_wendu"
+                    app:layout_constraintStart_toStartOf="parent"
+                    tools:ignore="MissingConstraints">
+
+                    <Button
+                        android:id="@+id/set_stand_solt_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginTop="181px"
+                        android:layout_marginRight="37px"
+                        android:gravity="center"
+                        android:textAllCaps="false"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <Button
+                        android:id="@+id/set_pidai_solt_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginTop="275px"
+                        android:layout_marginRight="37px"
+
+                        android:gravity="center"
+                        android:textAllCaps="false"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <Button
+                        android:id="@+id/chai_fen_solt_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginTop="369px"
+                        android:layout_marginRight="37px"
+                        android:gravity="center"
+                        android:textAllCaps="false"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+                    <Button
+                        android:id="@+id/hebing_solt_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginTop="463px"
+                        android:layout_marginRight="37px"
+
+                        android:gravity="center"
+                        android:textAllCaps="false"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <Button
+                        android:id="@+id/set_all_solt_stand_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginRight="37px"
+
+                        android:gravity="center"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textAllCaps="false"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/bchestnut_textview16"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/bchestnut_textview16" />
+
+                    <Button
+                        android:id="@+id/set_all_solt_pidai_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginRight="37px"
+
+                        android:gravity="center"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textAllCaps="false"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/bchestnut_textview17"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/bchestnut_textview17" />
+
+
+                    <Button
+                        android:id="@+id/set_all_solt_dan_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginRight="37px"
+
+                        android:gravity="center"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textAllCaps="false"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/bchestnut_textview19"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/bchestnut_textview19" />
+
+                    <Button
+                        android:id="@+id/set_all_solt_fuwei_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginRight="37px"
+
+                        android:gravity="center"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textAllCaps="false"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/bchestnut_textview21"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/bchestnut_textview21" />
+
+                    <Button
+                        android:id="@+id/testmodel_duandian_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginTop="959px"
+                        android:layout_marginRight="37px"
+
+                        android:gravity="center"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textAllCaps="false"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        android:visibility="gone"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <Button
+                        android:id="@+id/arrangement_of_cargo_lanes_btn"
+                        android:layout_width="144px"
+                        android:layout_height="60px"
+                        android:layout_marginRight="37px"
+                        android:layout_marginTop="30px"
+                        android:gravity="center"
+                        android:text="@string/background_backgroound_ensure"
+                        android:textAllCaps="false"
+                        android:textColor="@color/ui_base_ghostwhite"
+                        android:textSize="24px"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/hebing_solt_btn" />
+
+                    <LinearLayout
+                        android:id="@+id/layout_slot_no"
+                        android:layout_width="0dp"
+                        android:visibility="visible"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        app:layout_constraintBottom_toBottomOf="@+id/set_stand_solt_btn"
+                        app:layout_constraintEnd_toStartOf="@+id/set_stand_solt_btn"
+                        app:layout_constraintStart_toEndOf="@+id/bchestnut_textview3"
+                        app:layout_constraintTop_toTopOf="@+id/set_stand_solt_btn">
+
+                        <EditText
+                            android:id="@+id/set_stand_solt_edit"
+                            android:layout_width="0dp"
+                            android:layout_height="64px"
+                            android:layout_marginLeft="10px"
+                            android:layout_marginRight="10px"
+                            android:layout_weight="1"
+                            android:background="@drawable/bchestnut_edittext_background"
+                            android:hint="@string/background_slot_info_modify_slot_start_no"
+                            android:inputType="number"
+                            android:maxLength="4"
+                            android:paddingLeft="10px"
+                            android:textSize="24px" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:gravity="center"
+                            android:text="-"
+                            android:textSize="40px" />
+
+                        <EditText
+                            android:id="@+id/set_stand_solt_edit_end"
+                            android:layout_width="0dp"
+                            android:layout_height="64px"
+                            android:layout_marginLeft="10px"
+                            android:layout_marginRight="10px"
+                            android:layout_weight="1"
+                            android:background="@drawable/bchestnut_edittext_background"
+                            android:hint="@string/background_slot_info_modify_slot_end_no"
+                            android:inputType="number"
+                            android:maxLength="4"
+                            android:paddingLeft="10px"
+                            android:textSize="24px" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layout_slot_pidai"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        app:layout_constraintBottom_toBottomOf="@+id/set_pidai_solt_btn"
+                        app:layout_constraintEnd_toStartOf="@+id/set_pidai_solt_btn"
+                        app:layout_constraintStart_toEndOf="@+id/bchestnut_textview4"
+                        app:layout_constraintTop_toTopOf="@+id/set_pidai_solt_btn">
+
+                        <EditText
+                            android:id="@+id/set_pidai_solt_edit"
+                            android:layout_width="0dp"
+                            android:layout_height="64px"
+                            android:layout_marginLeft="10px"
+                            android:layout_marginRight="10px"
+                            android:layout_weight="1"
+                            android:background="@drawable/bchestnut_edittext_background"
+                            android:hint="@string/background_slot_info_modify_slot_start_no"
+                            android:inputType="number"
+                            android:maxLength="4"
+                            android:paddingLeft="10px"
+                            android:textSize="24px" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:gravity="center"
+                            android:text="-"
+                            android:textSize="40px" />
+                        <EditText
+                            android:id="@+id/set_pidai_solt_edit_end"
+                            android:layout_width="0dp"
+                            android:layout_height="64px"
+                            android:layout_marginLeft="10px"
+                            android:layout_marginRight="10px"
+                            android:layout_weight="1"
+                            android:background="@drawable/bchestnut_edittext_background"
+                            android:hint="@string/background_slot_info_modify_slot_end_no"
+                            android:inputType="number"
+                            android:maxLength="4"
+                            android:paddingLeft="10px"
+                            android:textSize="24px" />
+                    </LinearLayout>
+                    <!--                <EditText-->
+                    <!--                    android:id="@+id/set_stand_solt_edit"-->
+                    <!--                    android:layout_width="match_parent"-->
+                    <!--                    android:layout_height="64px"-->
+                    <!--                    android:layout_marginLeft="260px"-->
+                    <!--                    android:layout_marginTop="179px"-->
+                    <!--                    android:layout_marginRight="200px"-->
+                    <!--                    android:background="@drawable/bchestnut_edittext_background"-->
+                    <!--                    android:hint="@string/please_enter_solt"-->
+                    <!--                    android:inputType="number"-->
+                    <!--                    android:paddingLeft="10px"-->
+                    <!--                    android:maxLength="3"-->
+                    <!--                    android:textSize="24px"-->
+                    <!--                    app:layout_constraintEnd_toStartOf="@+id/set_stand_solt_btn"-->
+                    <!--                    app:layout_constraintStart_toEndOf="@+id/bchestnut_textview3"-->
+                    <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+                    <!--                <EditText-->
+                    <!--                    android:id="@+id/set_pidai_solt_edit"-->
+                    <!--                    android:layout_width="match_parent"-->
+                    <!--                    android:layout_height="64px"-->
+                    <!--                    android:layout_marginLeft="260px"-->
+                    <!--                    android:layout_marginTop="273px"-->
+                    <!--                    android:layout_marginRight="200px"-->
+                    <!--                    android:background="@drawable/bchestnut_edittext_background"-->
+                    <!--                    android:hint="@string/please_enter_solt"-->
+                    <!--                    android:inputType="number"-->
+                    <!--                    android:maxLength="3"-->
+                    <!--                    android:paddingLeft="10px"-->
+                    <!--                    android:textSize="24px"-->
+                    <!--                    app:layout_constraintEnd_toStartOf="@+id/set_pidai_solt_btn"-->
+                    <!--                    app:layout_constraintStart_toEndOf="@+id/bchestnut_textview4"-->
+                    <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+                    <EditText
+                        android:id="@+id/chai_fen_solt_edit"
+                        android:layout_width="match_parent"
+                        android:layout_height="64px"
+                        android:layout_marginLeft="260px"
+                        android:layout_marginTop="367px"
+                        android:layout_marginRight="200px"
+                        android:background="@drawable/bchestnut_edittext_background"
+                        android:hint="@string/please_enter_solt"
+                        android:inputType="number"
+                        android:maxLength="3"
+                        android:paddingLeft="10px"
+                        android:textSize="24px"
+                        app:layout_constraintEnd_toStartOf="@+id/chai_fen_solt_btn"
+                        app:layout_constraintStart_toEndOf="@+id/bchestnut_textview9"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <EditText
+                        android:id="@+id/hebing_solt_edit"
+                        android:layout_width="match_parent"
+                        android:layout_height="64px"
+                        android:layout_marginLeft="260px"
+                        android:layout_marginTop="461px"
+                        android:layout_marginRight="200px"
+                        android:background="@drawable/bchestnut_edittext_background"
+                        android:hint="@string/please_enter_solt"
+                        android:inputType="number"
+                        android:maxLength="3"
+                        android:paddingLeft="10px"
+                        android:textSize="24px"
+                        app:layout_constraintEnd_toStartOf="@+id/hebing_solt_btn"
+                        app:layout_constraintStart_toEndOf="@+id/bchestnut_textview10"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <EditText
+                        android:id="@+id/arrangement_of_cargo_lanes_edit"
+                        android:layout_width="match_parent"
+                        android:layout_height="64px"
+                        android:layout_marginLeft="260px"
+                        android:layout_marginRight="200px"
+                        android:background="@drawable/bchestnut_edittext_background"
+                        android:hint="@string/please_enter"
+                        android:inputType="number"
+                        android:maxLength="3"
+                        android:paddingLeft="10px"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/arrangement_of_cargo_lanes_btn"
+                        app:layout_constraintStart_toEndOf="@+id/arrangement_of_cargo_lanes_btn"
+                        app:layout_constraintTop_toTopOf="@+id/arrangement_of_cargo_lanes_btn" />
+
+                    <!--                <TextView-->
+                    <!--                    android:id="@+id/cargo_lane_jitter_times_edit"-->
+                    <!--                    android:layout_width="match_parent"-->
+                    <!--                    android:layout_height="64px"-->
+                    <!--                    android:layout_marginLeft="260px"-->
+                    <!--                    android:layout_marginRight="200px"-->
+                    <!--                    android:background="@drawable/bchestnut_edittext_background"-->
+                    <!--                    android:paddingLeft="10px"-->
+                    <!--                    android:textSize="24px"-->
+                    <!--                    android:maxLength="3"-->
+                    <!--                    app:layout_constraintBottom_toBottomOf="@+id/bchestnut_textview22"-->
+                    <!--                    app:layout_constraintEnd_toStartOf="@+id/cargo_lane_jitter_times_btn"-->
+                    <!--                    app:layout_constraintStart_toEndOf="@+id/bchestnut_textview22"-->
+                    <!--                    app:layout_constraintTop_toTopOf="@+id/bchestnut_textview22" />-->
+
+                    <LinearLayout
+                        android:id="@+id/cargo_lane_jitter_times_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="63px"
+                        android:background="@drawable/bchestnut_edittext_background"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        app:layout_constraintBottom_toBottomOf="@+id/bchestnut_textview22"
+                        app:layout_constraintEnd_toEndOf="@+id/hebing_solt_btn"
+                        app:layout_constraintStart_toStartOf="@+id/hebing_solt_edit"
+                        app:layout_constraintTop_toTopOf="@+id/bchestnut_textview22">
+
+                        <TextView
+                            android:id="@+id/cargo_lane_jitter_times_edit"
+                            android:layout_width="0dp"
+                            android:layout_height="59px"
+                            android:layout_gravity="center_vertical"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:inputType="text"
+                            android:paddingLeft="5dp"
+                            android:text=""
+                            android:textAllCaps="false"
+                            android:textSize="24px" />
+
+                        <View
+                            android:layout_width="20px"
+                            android:layout_height="20px"
+                            android:layout_marginTop="6px"
+                            android:layout_marginRight="25px"
+                            android:background="@drawable/bcoffee_triangle_bg" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="52px"
+                        android:layout_marginLeft="67px"
+                        android:layout_marginTop="29px"
+                        android:text="@string/background_skin_setting"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="36px"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview3"
+                        android:layout_width="220px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="30px"
+                        android:text="@string/background_spring_set_slot_spring"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/layout_slot_no"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/layout_slot_no" />
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview4"
+                        android:layout_width="220px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="30px"
+                        android:text="@string/background_spring_set_slot_belts"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/layout_slot_pidai"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/layout_slot_pidai" />
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview9"
+                        android:layout_width="220px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="30px"
+                        android:text="@string/background_spring_set_single_slot"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/chai_fen_solt_edit"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/chai_fen_solt_edit" />
+
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview10"
+                        android:layout_width="220px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="30px"
+                        android:text="@string/background_spring_set_double_slot"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/hebing_solt_edit"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/hebing_solt_edit" />
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview23"
+                        android:layout_width="220px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="30px"
+                        android:text="@string/arrangement_of_cargo_lanes"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintBottom_toBottomOf="@+id/arrangement_of_cargo_lanes_edit"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/arrangement_of_cargo_lanes_edit" />
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview22"
+                        android:layout_width="220px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="30px"
+                        android:layout_marginTop="60px"
+                        android:text="@string/cargo_lane_jitter_times"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/bchestnut_textview23" />
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview16"
+                        android:layout_width="400px"
+                        android:layout_height="50px"
+                        android:layout_marginLeft="30px"
+                        android:layout_marginTop="55px"
+                        android:text="@string/background_spring_set_slot_spring_all"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/bchestnut_textview22" />
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview17"
+                        android:layout_width="wrap_content"
+                        android:layout_height="37px"
+                        android:layout_marginLeft="30px"
+                        android:layout_marginTop="55px"
+                        android:text="@string/background_spring_set_slot_belts_all"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/bchestnut_textview16" />
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview19"
+                        android:layout_width="400px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="30px"
+                        android:layout_marginTop="55px"
+                        android:text="@string/background_spring_set_single_slot_all"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/bchestnut_textview17" />
+
+                    <TextView
+                        android:id="@+id/bchestnut_textview21"
+                        android:layout_width="wrap_content"
+                        android:layout_height="37px"
+                        android:layout_marginLeft="30px"
+                        android:layout_marginTop="55px"
+                        android:text="@string/cargo_lanes_reset"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/bchestnut_textview19" />
+
+                    <TextView
+                        android:id="@+id/stopped_after_power_off"
+                        android:layout_width="wrap_content"
+                        android:layout_height="37px"
+                        android:layout_marginLeft="30px"
+                        android:layout_marginTop="971px"
+                        android:text="@string/stopped_after_power_off"
+                        android:textColor="@color/text_color_bt"
+                        android:textSize="24px"
+                        android:visibility="gone"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:id="@+id/bchestnut_view7"
+                        android:layout_width="match_parent"
+                        android:layout_height="1px"
+                        android:layout_marginLeft="37px"
+                        android:layout_marginTop="118px"
+                        android:background="#BEBBBB"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+
+
+
+    </ScrollView>
+</LinearLayout>
